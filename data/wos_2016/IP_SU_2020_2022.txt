@@ -1,0 +1,121 @@
+Research Areas	Record Count	% of 2,836
+Engineering	448	15.797
+Science Technology Other Topics	359	12.659
+Environmental Sciences Ecology	312	11.001
+Computer Science	291	10.261
+Physics	278	9.803
+Chemistry	252	8.886
+Mathematics	218	7.687
+Materials Science	182	6.417
+Energy Fuels	134	4.725
+Telecommunications	125	4.408
+Public Environmental Occupational Health	122	4.302
+Plant Sciences	99	3.491
+Thermodynamics	83	2.927
+Biochemistry Molecular Biology	70	2.468
+Agriculture	62	2.186
+Pharmacology Pharmacy	62	2.186
+Mechanics	58	2.045
+General Internal Medicine	54	1.904
+Infectious Diseases	50	1.763
+Neurosciences Neurology	46	1.622
+Business Economics	45	1.587
+Food Science Technology	39	1.375
+Life Sciences Biomedicine Other Topics	38	1.340
+Psychiatry	37	1.305
+Microbiology	36	1.269
+Immunology	34	1.199
+Research Experimental Medicine	34	1.199
+Biotechnology Applied Microbiology	33	1.164
+Instruments Instrumentation	33	1.164
+Psychology	31	1.093
+Cardiovascular System Cardiology	30	1.058
+Polymer Science	28	0.987
+Geology	24	0.846
+Mathematical Computational Biology	24	0.846
+Automation Control Systems	23	0.811
+Metallurgy Metallurgical Engineering	23	0.811
+Meteorology Atmospheric Sciences	23	0.811
+Gastroenterology Hepatology	22	0.776
+Endocrinology Metabolism	21	0.740
+Optics	21	0.740
+Water Resources	21	0.740
+Health Care Sciences Services	20	0.705
+Oncology	19	0.670
+Zoology	18	0.635
+Biophysics	17	0.599
+Tropical Medicine	17	0.599
+Genetics Heredity	16	0.564
+Obstetrics Gynecology	16	0.564
+Pediatrics	16	0.564
+Radiology Nuclear Medicine Medical Imaging	16	0.564
+Construction Building Technology	14	0.494
+Nutrition Dietetics	14	0.494
+Nuclear Science Technology	13	0.458
+Operations Research Management Science	13	0.458
+Social Sciences Other Topics	13	0.458
+Surgery	13	0.458
+Imaging Science Photographic Technology	12	0.423
+Integrative Complementary Medicine	12	0.423
+Mycology	12	0.423
+Veterinary Sciences	12	0.423
+Astronomy Astrophysics	11	0.388
+Cell Biology	11	0.388
+Toxicology	11	0.388
+Ophthalmology	10	0.353
+Remote Sensing	10	0.353
+Parasitology	9	0.317
+Transportation	9	0.317
+Biodiversity Conservation	8	0.282
+Crystallography	8	0.282
+Hematology	8	0.282
+Respiratory System	8	0.282
+Entomology	7	0.247
+Urology Nephrology	7	0.247
+Public Administration	6	0.212
+Transplantation	6	0.212
+Anesthesiology	5	0.176
+Electrochemistry	5	0.176
+Forestry	5	0.176
+Geochemistry Geophysics	5	0.176
+Pathology	5	0.176
+Virology	5	0.176
+Anatomy Morphology	4	0.141
+Development Studies	4	0.141
+Education Educational Research	4	0.141
+Emergency Medicine	4	0.141
+Family Studies	4	0.141
+Information Science Library Science	4	0.141
+Medical Informatics	4	0.141
+Evolutionary Biology	3	0.106
+Marine Freshwater Biology	3	0.106
+Microscopy	3	0.106
+Physiology	3	0.106
+Social Work	3	0.106
+Biomedical Social Sciences	2	0.071
+Communication	2	0.071
+Dentistry Oral Surgery Medicine	2	0.071
+Dermatology	2	0.071
+Fisheries	2	0.071
+Geriatrics Gerontology	2	0.071
+Government Law	2	0.071
+International Relations	2	0.071
+Medical Laboratory Technology	2	0.071
+Physical Geography	2	0.071
+Religion	2	0.071
+Rheumatology	2	0.071
+Social Issues	2	0.071
+Urban Studies	2	0.071
+Allergy	1	0.035
+Arts Humanities Other Topics	1	0.035
+Behavioral Sciences	1	0.035
+Developmental Biology	1	0.035
+Literature	1	0.035
+Mathematical Methods In Social Sciences	1	0.035
+Medical Ethics	1	0.035
+Oceanography	1	0.035
+Rehabilitation	1	0.035
+Sport Sciences	1	0.035
+Substance Abuse	1	0.035
+
+1 record(s) (0.035%) do not contain data in the field being analyzed

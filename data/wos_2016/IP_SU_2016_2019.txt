@@ -1,0 +1,111 @@
+Research Areas	Record Count	% of 1,040
+Acoustics	2	0.192
+Agriculture	32	3.077
+Allergy	1	0.096
+Anatomy Morphology	1	0.096
+Anesthesiology	1	0.096
+Anthropology	1	0.096
+Art	1	0.096
+Asian Studies	1	0.096
+Astronomy Astrophysics	19	1.827
+Automation Control Systems	3	0.288
+Behavioral Sciences	2	0.192
+Biochemistry Molecular Biology	20	1.923
+Biodiversity Conservation	4	0.385
+Biomedical Social Sciences	2	0.192
+Biophysics	7	0.673
+Biotechnology Applied Microbiology	13	1.250
+Business Economics	16	1.538
+Cardiovascular System Cardiology	10	0.962
+Cell Biology	1	0.096
+Chemistry	99	9.519
+Computer Science	67	6.442
+Construction Building Technology	2	0.192
+Crystallography	5	0.481
+Demography	1	0.096
+Dentistry Oral Surgery Medicine	1	0.096
+Dermatology	1	0.096
+Education Educational Research	2	0.192
+Electrochemistry	11	1.058
+Emergency Medicine	1	0.096
+Endocrinology Metabolism	8	0.769
+Energy Fuels	23	2.212
+Engineering	144	13.846
+Entomology	6	0.577
+Environmental Sciences Ecology	80	7.692
+Evolutionary Biology	3	0.288
+Fisheries	1	0.096
+Food Science Technology	9	0.865
+Gastroenterology Hepatology	19	1.827
+General Internal Medicine	38	3.654
+Genetics Heredity	16	1.538
+Geology	14	1.346
+Geriatrics Gerontology	2	0.192
+Government Law	1	0.096
+Health Care Sciences Services	7	0.673
+Hematology	3	0.288
+History Philosophy Of Science	1	0.096
+Imaging Science Photographic Technology	3	0.288
+Immunology	15	1.442
+Infectious Diseases	19	1.827
+Information Science Library Science	3	0.288
+Instruments Instrumentation	16	1.538
+Integrative Complementary Medicine	2	0.192
+International Relations	2	0.192
+Legal Medicine	1	0.096
+Life Sciences Biomedicine Other Topics	23	2.212
+Marine Freshwater Biology	1	0.096
+Materials Science	69	6.635
+Mathematical Computational Biology	2	0.192
+Mathematical Methods In Social Sciences	1	0.096
+Mathematics	54	5.192
+Mechanics	26	2.500
+Medical Ethics	1	0.096
+Medical Informatics	5	0.481
+Metallurgy Metallurgical Engineering	5	0.481
+Meteorology Atmospheric Sciences	6	0.577
+Microbiology	21	2.019
+Microscopy	1	0.096
+Mycology	4	0.385
+Neurosciences Neurology	12	1.154
+Nuclear Science Technology	10	0.962
+Nursing	1	0.096
+Nutrition Dietetics	12	1.154
+Obstetrics Gynecology	15	1.442
+Oncology	5	0.481
+Operations Research Management Science	1	0.096
+Ophthalmology	6	0.577
+Optics	8	0.769
+Orthopedics	3	0.288
+Otorhinolaryngology	1	0.096
+Parasitology	3	0.288
+Pediatrics	14	1.346
+Pharmacology Pharmacy	29	2.788
+Philosophy	1	0.096
+Physical Geography	1	0.096
+Physics	141	13.558
+Physiology	1	0.096
+Plant Sciences	31	2.981
+Polymer Science	8	0.769
+Psychiatry	11	1.058
+Psychology	15	1.442
+Public Environmental Occupational Health	58	5.577
+Radiology Nuclear Medicine Medical Imaging	8	0.769
+Remote Sensing	1	0.096
+Research Experimental Medicine	11	1.058
+Respiratory System	3	0.288
+Science Technology Other Topics	96	9.231
+Social Sciences Other Topics	5	0.481
+Sociology	1	0.096
+Sport Sciences	2	0.192
+Surgery	8	0.769
+Telecommunications	35	3.365
+Thermodynamics	23	2.212
+Toxicology	10	0.962
+Transplantation	3	0.288
+Tropical Medicine	6	0.577
+Urology Nephrology	1	0.096
+Veterinary Sciences	6	0.577
+Virology	1	0.096
+Water Resources	9	0.865
+Zoology	6	0.577

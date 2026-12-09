@@ -1,0 +1,128 @@
+Research Areas	Record Count	% of 4,209
+Science Technology Other Topics	662	15.728
+Engineering	570	13.542
+Chemistry	508	12.069
+Physics	486	11.547
+Computer Science	336	7.983
+Materials Science	278	6.605
+Mathematics	266	6.320
+Environmental Sciences Ecology	228	5.417
+Thermodynamics	194	4.609
+Telecommunications	158	3.754
+Energy Fuels	138	3.279
+Plant Sciences	138	3.279
+Mechanics	123	2.922
+Radiology Nuclear Medicine Medical Imaging	116	2.756
+Public Environmental Occupational Health	115	2.732
+Food Science Technology	107	2.542
+Agriculture	104	2.471
+Biochemistry Molecular Biology	94	2.233
+General Internal Medicine	91	2.162
+Pharmacology Pharmacy	85	2.019
+Business Economics	81	1.924
+Neurosciences Neurology	72	1.711
+Polymer Science	56	1.330
+Oncology	49	1.164
+Surgery	46	1.093
+Electrochemistry	45	1.069
+Cardiovascular System Cardiology	43	1.022
+Psychology	41	0.974
+Research Experimental Medicine	41	0.974
+Psychiatry	39	0.927
+Water Resources	38	0.903
+Automation Control Systems	37	0.879
+Infectious Diseases	37	0.879
+Biotechnology Applied Microbiology	36	0.855
+Optics	36	0.855
+Immunology	34	0.808
+Geology	33	0.784
+Microbiology	32	0.760
+Obstetrics Gynecology	32	0.760
+Pediatrics	28	0.665
+Biophysics	27	0.641
+Nutrition Dietetics	27	0.641
+Astronomy Astrophysics	26	0.618
+Meteorology Atmospheric Sciences	26	0.618
+Gastroenterology Hepatology	25	0.594
+Ophthalmology	24	0.570
+Instruments Instrumentation	23	0.546
+Health Care Sciences Services	21	0.499
+Endocrinology Metabolism	20	0.475
+Life Sciences Biomedicine Other Topics	20	0.475
+Metallurgy Metallurgical Engineering	19	0.451
+Social Sciences Other Topics	19	0.451
+Transportation	19	0.451
+Mathematical Computational Biology	16	0.380
+Genetics Heredity	15	0.356
+Operations Research Management Science	15	0.356
+Urology Nephrology	15	0.356
+Dentistry Oral Surgery Medicine	14	0.333
+Imaging Science Photographic Technology	14	0.333
+Physical Geography	14	0.333
+Biodiversity Conservation	13	0.309
+Crystallography	13	0.309
+Remote Sensing	13	0.309
+Acoustics	12	0.285
+Cell Biology	12	0.285
+Education Educational Research	12	0.285
+Medical Informatics	12	0.285
+Toxicology	12	0.285
+Construction Building Technology	11	0.261
+Entomology	11	0.261
+Mycology	11	0.261
+Public Administration	11	0.261
+Pathology	9	0.214
+Respiratory System	9	0.214
+Nuclear Science Technology	8	0.190
+Veterinary Sciences	8	0.190
+Geochemistry Geophysics	7	0.166
+Information Science Library Science	7	0.166
+Orthopedics	7	0.166
+Dermatology	6	0.143
+Hematology	6	0.143
+Medical Laboratory Technology	6	0.143
+Mineralogy	6	0.143
+Rheumatology	6	0.143
+Substance Abuse	6	0.143
+Zoology	6	0.143
+Behavioral Sciences	5	0.119
+Development Studies	5	0.119
+Emergency Medicine	5	0.119
+Government Law	5	0.119
+Mining Mineral Processing	5	0.119
+Parasitology	5	0.119
+Physiology	5	0.119
+Sociology	5	0.119
+Tropical Medicine	5	0.119
+Communication	4	0.095
+Forestry	4	0.095
+Integrative Complementary Medicine	4	0.095
+Virology	4	0.095
+Allergy	3	0.071
+Anatomy Morphology	3	0.071
+Anesthesiology	3	0.071
+Arts Humanities Other Topics	3	0.071
+Evolutionary Biology	3	0.071
+Family Studies	3	0.071
+Nursing	3	0.071
+Transplantation	3	0.071
+Biomedical Social Sciences	2	0.048
+Demography	2	0.048
+Fisheries	2	0.048
+Geriatrics Gerontology	2	0.048
+Marine Freshwater Biology	2	0.048
+Microscopy	2	0.048
+Oceanography	2	0.048
+Paleontology	2	0.048
+Religion	2	0.048
+Robotics	2	0.048
+Archaeology	1	0.024
+Geography	1	0.024
+International Relations	1	0.024
+Legal Medicine	1	0.024
+Mathematical Methods In Social Sciences	1	0.024
+Medical Ethics	1	0.024
+Social Issues	1	0.024
+Spectroscopy	1	0.024
+Urban Studies	1	0.024
+Women S Studies	1	0.024
